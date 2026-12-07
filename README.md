@@ -23,7 +23,7 @@ have led a team of 12 developers.
 
 #### What I'm building
 
-- **Gym class and membership booking** (.NET 10, PostgreSQL, React): concurrency-safe booking,
+- **Gym class and membership booking** (.NET 10, SQL Server, React): concurrency-safe booking,
   waitlists, background jobs with an outbox, Testcontainers tests. *In progress.*
 - **AI job application tracker** (Node.js, PostgreSQL, Claude API, React): AI suggestions that
   are never saved until a person approves them. *Planned.*
