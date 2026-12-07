@@ -19,7 +19,7 @@ have led a team of 12 developers.
 | Architecture | Clean Architecture, CQRS, Domain-Driven Design, multi-tenant design |
 | Frontend | React, TypeScript, WPF / MVVM |
 | Quality and delivery | xUnit, Moq, FluentAssertions, Vitest, Playwright, Docker, GitLab CI, GitHub Actions, Azure DevOps |
-| Operations and AI | Prometheus, Grafana / Loki, OpenID Connect / JWT, Claude API with human approval |
+| Operations and AI | Prometheus, Grafana / Loki, OpenID Connect / JWT, LLM integration (Claude, OpenAI, Gemini) with human approval |
 
 #### What I'm building
 
